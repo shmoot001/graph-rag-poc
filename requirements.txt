@@ -1,0 +1,40 @@
+# Core dependencies
+langchain>=0.1.0
+
+# LLM Providers (choose one or more)
+langchain-anthropic>=0.1.0  # For Claude (paid)
+anthropic>=0.18.0
+langchain-openai>=0.0.5     # For OpenAI (paid)
+openai>=1.12.0
+langchain-ollama>=0.1.0     # For Ollama (FREE - local)
+
+# Neo4j
+neo4j>=5.14.0
+langchain-community>=0.0.20
+
+# Document processing
+pypdf>=3.17.0
+python-docx>=1.1.0
+unstructured>=0.11.0
+
+# Embeddings and vector operations
+sentence-transformers>=2.2.2
+numpy>=1.24.0
+
+# Visualization
+pyvis>=0.3.2
+matplotlib>=3.7.0
+networkx>=3.1
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+tqdm>=4.66.0
+
+# Evaluation
+ragas>=0.1.0
+datasets>=2.14.0
+
+# CLI and user interface
+rich>=13.7.0
+typer>=0.9.0
